@@ -1,0 +1,5 @@
+[
+    {"name": "Alice", "age": 25, "income": 50000, "score": 85},
+    {"name": "Bob", "age": 30, "income": 60000, "score": 90},
+    {"name": "Charlie", "age": 35, "income": 70000, "score": 95}
+]
